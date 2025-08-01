@@ -1,0 +1,456 @@
+<!-- Date and Info -->
+            <div class="text-right">
+                <div class="gold-accent text-police-dark px-4 py-2 rounded-lg font-semibold mb-2">
+                    <span id="currentDate"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Main Content -->
+<div class="max-w-6xl mx-auto p-8">
+    <!-- Form Header -->
+    <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <label class="block text-police-dark font-semibold mb-2">Kegiatan/Acara:</label>
+                <input type="text" class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-police-blue focus:outline-none" placeholder="Contoh: Latihan Baris Berbaris">
+            </div>
+            <div>
+                <label class="block text-police-dark font-semibold mb-2">Tanggal:</label>
+                <input type="date" class="w-full p-3 border-2 border-gray-300 rounded-lg focus:border-police-blue focus:outline-none">
+            </div>
+        </div>
+    </div>
+
+    <!-- Attendance Table -->
+    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+        <div class="gradient-header text-white p-4">
+            <h2 class="text-xl font-bold text-center">DAFTAR HADIR POLISI TARUNA</h2>
+        </div>
+        
+        <div class="overflow-x-auto">
+            <table class="w-full">
+                <thead class="bg-police-blue text-white">
+                    <tr>
+                        <th class="px-4 py-3 text-center font-semibold">No.</th>
+                        <th class="px-6 py-3 text-left font-semibold">Nama Lengkap</th>
+                        <th class="px-4 py-3 text-center font-semibold">Kelas</th>
+                        <th class="px-6 py-3 text-center font-semibold">Keterangan Hadir</th>
+                    </tr>
+                </thead>
+                <tbody id="attendanceTable">
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">1</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Anatasya Hanifatuzzahra">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XII ANM 2">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">2</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Abyya Bening Panggalih">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XII DPIB">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">3</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Elvina Dina Rahayu">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XII TKJ 2">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">4</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Wiam Atikah Arnaz">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XII ANM 2">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">5</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Hilmy Abdullah Mufid">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XII LPKC2">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">6</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Mikhael Yesua Reksata">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XI ANM 1">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">7</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Mochammad Khoirul Anwar">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XI TKRO 1">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">8</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Muhammad Feril Maulana">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XI RPL 1">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">9</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Susmertha Lillatul Sahlan">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="XI DKV 2">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">10</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Azizah Arifatus Sa'diah">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="X LPKC 2">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">11</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Lira Chandra Romadona">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="X LPKC 4">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">12</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Dimas Andika Rezky Yudhistira">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="X TKRO 2">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">13</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Muhamad Rizky Bayu Permana">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="X TBSM 1">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">14</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Dyah Ayu Paramitha A.W">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="X DKV 1">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="border-b hover:bg-blue-50">
+                        <td class="px-4 py-4 text-center font-medium">15</td>
+                        <td class="px-6 py-4">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" value="Diva Putri .A">
+                        </td>
+                        <td class="px-4 py-4 text-center">
+                            <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" value="X DKV 2">
+                        </td>
+                        <td class="px-6 py-4 text-center">
+                            <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                                <option value="">Pilih</option>
+                                <option value="Hadir">✓ Hadir</option>
+                                <option value="Izin">⚠ Izin</option>
+                                <option value="Sakit">🏥 Sakit</option>
+                                <option value="Alpha">✗ Alpha</option>
+                            </select>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="mt-6 flex flex-wrap gap-4 justify-center no-print">
+        <button onclick="addRow()" class="bg-police-blue hover:bg-blue-800 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition-colors">
+            + Tambah Baris
+        </button>
+        <button onclick="exportToGoogleSheets()" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition-colors">
+            📊 Export ke Google Sheets
+        </button>
+        <button onclick="connectGoogleForms()" class="bg-police-gold hover:bg-yellow-500 text-police-dark px-6 py-3 rounded-lg font-semibold shadow-lg transition-colors">
+            📝 Hubungkan Google Forms
+        </button>
+        <button onclick="window.print()" class="bg-gray-600 hover:bg-gray-700 text-white px-6 py-3 rounded-lg font-semibold shadow-lg transition-colors">
+            🖨️ Cetak
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <div class="mt-8 bg-white rounded-lg shadow-lg p-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+                <h3 class="font-semibold text-police-dark mb-3">Petugas Absensi:</h3>
+                <div class="space-y-2">
+                    <div class="text-center">
+                        <p class="font-semibold text-police-dark">Polisi Taruna SMKN 11 Malang</p>
+                        <p class="text-police-dark">Kepala Urusan Administrasi</p>
+                    </div>
+                    <div class="w-40 h-16 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-gray-500 text-sm mx-auto">
+                        Tanda Tangan
+                    </div>
+                    <div class="text-center">
+                        <p class="font-semibold text-police-dark underline">Abyya Bening Panggalih</p>
+                        <p class="text-sm text-police-dark">NRT.2312201102</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3 class="font-semibold text-police-dark mb-3">Mengetahui:</h3>
+                <div class="space-y-2">
+                    <div class="text-center">
+                        <p class="font-semibold text-police-dark">Polisi Taruna SMKN 11 Malang</p>
+                        <p class="text-police-dark">Pembina</p>
+                    </div>
+                    <div class="w-40 h-16 border-2 border-dashed border-gray-300 rounded flex items-center justify-center text-gray-500 text-sm mx-auto">
+                        Tanda Tangan
+                    </div>
+                    <div class="text-center">
+                        <p class="font-semibold text-police-dark underline">Mochammad Fajar Herdinansah</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Integration Instructions -->
+    <div class="mt-6 bg-blue-50 border-l-4 border-police-blue p-4 rounded-r-lg no-print">
+        <h3 class="font-semibold text-police-dark mb-2">📋 Petunjuk Integrasi:</h3>
+        <ul class="text-sm text-gray-700 space-y-1">
+            <li>• <strong>Google Sheets:</strong> Klik tombol "Export ke Google Sheets" untuk menyimpan data ke spreadsheet</li>
+            <li>• <strong>Google Forms:</strong> Klik "Hubungkan Google Forms" untuk membuat form absensi online</li>
+            <li>• <strong>Cetak:</strong> Gunakan tombol cetak untuk mencetak template kosong atau yang sudah diisi</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    // Set current date
+    document.getElementById('currentDate').textContent = '';
+
+    // Add new row function
+    function addRow() {
+        const table = document.getElementById('attendanceTable');
+        const rowCount = table.rows.length + 1;
+        const newRow = table.insertRow();
+        
+        newRow.className = 'border-b hover:bg-blue-50';
+        newRow.innerHTML = `
+            <td class="px-4 py-4 text-center font-medium">${rowCount}</td>
+            <td class="px-6 py-4">
+                <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none" placeholder="Nama Lengkap Taruna">
+            </td>
+            <td class="px-4 py-4 text-center">
+                <input type="text" class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none text-center" placeholder="A1">
+            </td>
+            <td class="px-6 py-4 text-center">
+                <select class="w-full p-2 border border-gray-300 rounded focus:border-police-blue focus:outline-none">
+                    <option value="">Pilih</option>
+                    <option value="Hadir">✓ Hadir</option>
+                    <option value="Izin">⚠ Izin</option>
+                    <option value="Sakit">🏥 Sakit</option>
+                    <option value="Alpha">✗ Alpha</option>
+                </select>
+            </td>
+        `;
+    }
+
+    // Google Sheets integration (demo)
+    function exportToGoogleSheets() {
+        alert('🔗 Untuk menghubungkan dengan Google Sheets:\n\n1. Buat Google Sheet baru\n2. Gunakan Google Apps Script untuk mengambil data dari form ini\n3. Atau copy-paste data manual ke spreadsheet\n\nFitur ini memerlukan setup tambahan dengan Google Apps Script untuk otomatisasi penuh.');
+    }
+
+    // Google Forms integration (demo)
+    function connectGoogleForms() {
+        alert('📝 Untuk menghubungkan dengan Google Forms:\n\n1. Buat Google Form dengan field yang sama\n2. Gunakan Google Apps Script untuk sinkronisasi\n3. Atau gunakan Zapier/Integromat untuk otomatisasi\n\nTemplate ini dapat dijadikan basis untuk membuat form online yang terintegrasi.');
+    }
+
+    // Auto-save to localStorage
+    function saveData() {
+        const formData = {};
+        const inputs = document.querySelectorAll('input, select');
+        inputs.forEach((input, index) => {
+            formData[index] = input.value;
+        });
+        localStorage.setItem('policeAttendance', JSON.stringify(formData));
+    }
+
+    // Load data from localStorage
+    function loadData() {
+        const savedData = localStorage.getItem('policeAttendance');
+        if (savedData) {
+            const formData = JSON.parse(savedData);
+            const inputs = document.querySelectorAll('input, select');
+            inputs.forEach((input, index) => {
+                if (formData[index]) {
+                    input.value = formData[index];
+                }
+            });
+        }
+    }
+
+    // Auto-save on input change
+    document.addEventListener('input', saveData);
+    document.addEventListener('change', saveData);
+
+    // Load data on page load
+    window.addEventListener('load', loadData);
+
+    // Names are already populated in the table
+</script>
